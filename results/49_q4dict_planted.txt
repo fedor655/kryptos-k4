@@ -1,0 +1,10 @@
+period  7 vig-type     : constraints 17, keyword-alphabet pairs tested 540089x540089, hits 0
+period  7 beaufort-type: constraints 17, keyword-alphabet pairs tested 540089x540089, hits 0
+   HIT period 8 vig-type: plain-alphabet kw=PALIMPSEST cipher-alphabet kw=ABASIC~
+   HIT period 8 vig-type: plain-alphabet kw=PALIMPSEST cipher-alphabet kw=ABSCISS~
+period  8 vig-type     : constraints 16, keyword-alphabet pairs tested 540089x540089, hits 2
+   HIT period 8 beaufort-type: plain-alphabet kw=PALIMPSEST cipher-alphabet kw=DISBASE
+period  8 beaufort-type: constraints 16, keyword-alphabet pairs tested 540089x540089, hits 1
+period  9 vig-type     : constraints 15, keyword-alphabet pairs tested 540089x540089, hits 0
+period  9 beaufort-type: constraints 15, keyword-alphabet pairs tested 540089x540089, hits 0
+total hits 3

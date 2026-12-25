@@ -1,0 +1,32 @@
+alphabets: 1085187
+period  1 vig : constraints 23 hits 0
+period  1 beau: constraints 23 hits 0
+period  2 vig : constraints 22 hits 0
+period  2 beau: constraints 22 hits 0
+period  3 vig : constraints 21 hits 0
+period  3 beau: constraints 21 hits 0
+period  4 vig : constraints 20 hits 0
+period  4 beau: constraints 20 hits 0
+period  5 vig : constraints 19 hits 0
+period  5 beau: constraints 19 hits 0
+period  6 vig : constraints 18 hits 0
+period  6 beau: constraints 18 hits 0
+period  7 vig : constraints 17 hits 0
+period  7 beau: constraints 17 hits 0
+period  8 vig : constraints 16 hits 0
+period  8 beau: constraints 16 hits 0
+period  9 vig : constraints 15 hits 0
+period  9 beau: constraints 15 hits 0
+period 10 vig : constraints 14 hits 0
+period 10 beau: constraints 14 hits 0
+period 11 vig : constraints 13 hits 0
+period 11 beau: constraints 13 hits 0
+period 12 vig : constraints 12 hits 0
+period 12 beau: constraints 12 hits 0
+period 13 vig : constraints 11 hits 0
+period 13 beau: constraints 11 hits 0
+period 14 vig : constraints 11 hits 0
+period 14 beau: constraints 11 hits 0
+period 15 vig : constraints  9 hits 0
+period 15 beau: constraints  9 hits 0
+pairs of alphabets tested per period: 1177630824969  total hits: 0

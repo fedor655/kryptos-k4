@@ -1,0 +1,9 @@
+width 2 done, tested so far 12 hits 0
+width 3 done, tested so far 48 hits 0
+width 4 done, tested so far 192 hits 0
+width 5 done, tested so far 912 hits 0
+width 6 done, tested so far 5232 hits 0
+width 7 done, tested so far 35472 hits 0
+width 8 done, tested so far 277392 hits 0
+width 9 done, tested so far 2454672 hits 0
+tested 2454672 permutations (x12 models x2 conventions x14 periods), hits 0

@@ -1,0 +1,1 @@
+tested 129816 permutations (x12 models x2 conventions x14 periods), hits 0

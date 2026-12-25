@@ -1,0 +1,27 @@
+distinct alphabets: 540087
+--- REAL K4 cribs: top scores (English text ~ -4.3, random ~ -7.5)
+-4.862  vig PA=kw CA=std KI=kw       kw=SIMULACRE~         key: FCORDBEUNDANL | TPEONICHTZO
+-4.946  beau PA=kw CA=kw KI=std      kw=CISTED~            key: BRONDCAPLASEF | OLACETRYMOM
+-4.999  vig PA=kw CA=kw KI=kw        kw=IRREPAIRABLE       key: CEFEEREDADFIZ | GWENTACTTWI
+-5.017  beau PA=std CA=std KI=kw     kw=INFORMEDLY         key: YBYHOREATAAAB | HFEENEHASPT
+-5.070  vig PA=kw CA=std KI=std      kw=POISTETTAKOON~     key: AFORIPANTBEPO | OTADRLOHERD
+-5.085  beau PA=kw CA=kw KI=std      kw=FICTIONIZE~        key: HRBOUTERADSAQ | DPEDEITYESM
+-5.088  beau PA=kw CA=kw KI=std      kw=FICTIONIZATION~    key: XZBOUTERATAAQ | EFEDEITYESM
+-5.093  vig PA=kw CA=std KI=std      kw=PREPARATORILY~     key: DIDRALONTEHEO | OWOONDOSARS
+-5.104  vig PA=kw CA=std KI=std      kw=CONDOTTIERE~       key: ZMDROPINSALEO | PSIDORMHEPR
+-5.106  beau PA=kw CA=kw KI=std      kw=ABRAHAMISTA~       key: TSITFERJUSTMN | SGREMYDAMOM
+-5.140  vig PA=kw CA=std KI=kw       kw=PHYCOXANTHIN       key: QXUFIESIEROVB | CESOBEITHER
+-5.149  beau PA=std CA=std KI=kw     kw=UNDISCOMPOSED      key: EBEHISOATAAAB | HDOONOHARLT
+--- null 0 (random ciphertext letters): top scores (English text ~ -4.3, random ~ -7.5)
+-4.924  vig PA=std CA=kw KI=kw       kw=BOUCHEES           key: INUETTHECAWWI | TSWARNEISRS
+--- null 1 (random ciphertext letters): top scores (English text ~ -4.3, random ~ -7.5)
+-4.588  vig PA=kw CA=std KI=kw       kw=CARBOSTYRIL        key: DYTHEBASENISM | RROMELYBIBL
+--- null 2 (random ciphertext letters): top scores (English text ~ -4.3, random ~ -7.5)
+-5.033  vig PA=kw CA=kw KI=std       kw=MAMMONIZE~         key: GELBRATITADSG | EOJALONCONQ
+--- null 3 (random ciphertext letters): top scores (English text ~ -4.3, random ~ -7.5)
+-5.130  beau PA=kw CA=kw KI=std      kw=ANTEBRIDAL~        key: LEEDNAAGETOBA | VRCOTSANTIW
+--- null 4 (random ciphertext letters): top scores (English text ~ -4.3, random ~ -7.5)
+-4.904  vig PA=kw CA=std KI=std      kw=DEUTEROSCOPIC      key: ATISIMPRIDEOG | TLYONYPERBW
+--- null 5 (random ciphertext letters): top scores (English text ~ -4.3, random ~ -7.5)
+-5.145  vig PA=kw CA=std KI=std      kw=MYROTHAMNUS        key: DBOWONEOFITYI | VFOCESOEAQU
+observed best -4.862 null bests [-4.924, -4.588, -5.033, -5.13, -4.904, -5.145]

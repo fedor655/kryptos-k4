@@ -1,0 +1,4 @@
+mask on plain side, other alphabet STD: consistent (period, dropped, redundant checks passed): []
+mask on plain side, other alphabet KA: consistent (period, dropped, redundant checks passed): []
+mask on cipher side, other alphabet STD: consistent (period, dropped, redundant checks passed): []
+mask on cipher side, other alphabet KA: consistent (period, dropped, redundant checks passed): []

@@ -1,0 +1,2 @@
+pt[i] = block[(192*i + 191) mod 337]: 336/336 letters match; the '?' cell (index 336) is read at i=[336]
+=> 1-based: plaintext letter i is ciphertext letter (192*i mod 337). 337 and 97 (K4) are both prime.

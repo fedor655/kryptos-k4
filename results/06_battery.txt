@@ -1,0 +1,61 @@
+=== A. progressive key: k_i = a[(i+o)%p] + s*((i+o)//p)  and  k_i = a[i%p] + s*i ===
+vig:P=STD,C=STD        hits(with >=4 collisions tested): []
+beau:P=STD,C=STD       hits(with >=4 collisions tested): []
+var:P=STD,C=STD        hits(with >=4 collisions tested): []
+vig:P=STD,C=KA         hits(with >=4 collisions tested): []
+beau:P=STD,C=KA        hits(with >=4 collisions tested): []
+var:P=STD,C=KA         hits(with >=4 collisions tested): []
+vig:P=KA,C=STD         hits(with >=4 collisions tested): []
+beau:P=KA,C=STD        hits(with >=4 collisions tested): []
+var:P=KA,C=STD         hits(with >=4 collisions tested): []
+vig:P=KA,C=KA          hits(with >=4 collisions tested): []
+beau:P=KA,C=KA         hits(with >=4 collisions tested): []
+var:P=KA,C=KA          hits(with >=4 collisions tested): []
+
+=== B1. ciphertext-autokey  k_i = s*idx(C[i-d]) + const ===
+vig:P=STD,C=STD        []
+beau:P=STD,C=STD       []
+var:P=STD,C=STD        []
+vig:P=STD,C=KA         []
+beau:P=STD,C=KA        []
+var:P=STD,C=KA         []
+vig:P=KA,C=STD         []
+beau:P=KA,C=STD        []
+var:P=KA,C=STD         []
+vig:P=KA,C=KA          []
+beau:P=KA,C=KA         []
+var:P=KA,C=KA          []
+
+=== B2. generic feedback: k_i = a*k_{i-L} + b*p_{i-L} + c*c_{i-L} + e (mod 26), L=1..4 ===
+vig:P=STD,C=STD        []
+beau:P=STD,C=STD       []
+var:P=STD,C=STD        []
+vig:P=STD,C=KA         []
+beau:P=STD,C=KA        []
+var:P=STD,C=KA         []
+vig:P=KA,C=STD         []
+beau:P=KA,C=STD        []
+var:P=KA,C=STD         []
+vig:P=KA,C=KA          []
+beau:P=KA,C=KA         []
+var:P=KA,C=KA          []
+
+=== C. unknown mono 'mask' + periodic additive key (difference-constraint test) ===
+mask on plain  side, known alphabet STD, sign +1: consistent periods<=26: [13, 16, 18, 19, 20, 23, 24, 25, 26]
+mask on plain  side, known alphabet STD, sign -1: consistent periods<=26: [13, 16, 18, 19, 20, 23, 24, 25, 26]
+mask on plain  side, known alphabet KA , sign +1: consistent periods<=26: [13, 16, 18, 19, 20, 23, 24, 25, 26]
+mask on plain  side, known alphabet KA , sign -1: consistent periods<=26: [13, 16, 18, 19, 20, 23, 24, 25, 26]
+mask on cipher side, known alphabet STD, sign +1: consistent periods<=26: [13, 16, 19, 20, 23, 24, 26]
+mask on cipher side, known alphabet STD, sign -1: consistent periods<=26: [13, 16, 19, 20, 23, 24, 26]
+mask on cipher side, known alphabet KA , sign +1: consistent periods<=26: [13, 16, 19, 20, 23, 24, 26]
+mask on cipher side, known alphabet KA , sign -1: consistent periods<=26: [13, 16, 19, 20, 23, 24, 26]
+
+=== D. Hill cipher n=2,3,4 (row-wise exhaustive), numbering STD/KA, both directions, all block phases ===
+Hill n=4 P=STD C=STD phase=0 dec: blocks=4 row-solution counts=[2, 2, 2, 2]  <-- CANDIDATE
+Hill n=4 P=STD C=STD phase=3 dec: blocks=4 row-solution counts=[1, 1, 1, 1]  <-- CANDIDATE
+Hill n=4 P=STD C=KA phase=0 dec: blocks=4 row-solution counts=[1, 1, 1, 1]  <-- CANDIDATE
+Hill n=4 P=STD C=KA phase=3 dec: blocks=4 row-solution counts=[1, 1, 1, 1]  <-- CANDIDATE
+Hill n=4 P=KA C=STD phase=3 dec: blocks=4 row-solution counts=[1, 1, 1, 1]  <-- CANDIDATE
+Hill n=4 P=KA C=KA phase=0 dec: blocks=4 row-solution counts=[1, 1, 1, 1]  <-- CANDIDATE
+Hill n=4 P=KA C=KA phase=3 dec: blocks=4 row-solution counts=[1, 1, 1, 1]  <-- CANDIDATE
+Hill done (only candidates printed).

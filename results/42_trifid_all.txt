@@ -1,0 +1,2 @@
+configurations tested: 968
+feasible (alignment, period, direction): []

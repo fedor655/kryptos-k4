@@ -1,0 +1,2 @@
+p HIT PMASK C=KA keyidx=STD sign=- file=work/txt_gutenberg_carroll-alice.txt.letters offset=5000 rev=0 key[21..33]=LTDOWNANDLOOK key[63..73]=IESTGARDENY | offsets tested 215224, hits 1
+k HIT KMASK beau:P=STD,C=STD file=work/txt_gutenberg_carroll-alice.txt.letters offset=5000 rev=0 key[21..33]=LTDOWNANDLOOK key[63..73]=IESTGARDENY | offsets tested 215224, hits 1

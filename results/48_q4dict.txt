@@ -1,0 +1,32 @@
+period  1 vig-type     : constraints 23, keyword-alphabet pairs tested 540089x540089, hits 0
+period  1 beaufort-type: constraints 23, keyword-alphabet pairs tested 540089x540089, hits 0
+period  2 vig-type     : constraints 22, keyword-alphabet pairs tested 540089x540089, hits 0
+period  2 beaufort-type: constraints 22, keyword-alphabet pairs tested 540089x540089, hits 0
+period  3 vig-type     : constraints 21, keyword-alphabet pairs tested 540089x540089, hits 0
+period  3 beaufort-type: constraints 21, keyword-alphabet pairs tested 540089x540089, hits 0
+period  4 vig-type     : constraints 20, keyword-alphabet pairs tested 540089x540089, hits 0
+period  4 beaufort-type: constraints 20, keyword-alphabet pairs tested 540089x540089, hits 0
+period  5 vig-type     : constraints 19, keyword-alphabet pairs tested 540089x540089, hits 0
+period  5 beaufort-type: constraints 19, keyword-alphabet pairs tested 540089x540089, hits 0
+period  6 vig-type     : constraints 18, keyword-alphabet pairs tested 540089x540089, hits 0
+period  6 beaufort-type: constraints 18, keyword-alphabet pairs tested 540089x540089, hits 0
+period  7 vig-type     : constraints 17, keyword-alphabet pairs tested 540089x540089, hits 0
+period  7 beaufort-type: constraints 17, keyword-alphabet pairs tested 540089x540089, hits 0
+period  8 vig-type     : constraints 16, keyword-alphabet pairs tested 540089x540089, hits 0
+period  8 beaufort-type: constraints 16, keyword-alphabet pairs tested 540089x540089, hits 0
+period  9 vig-type     : constraints 15, keyword-alphabet pairs tested 540089x540089, hits 0
+period  9 beaufort-type: constraints 15, keyword-alphabet pairs tested 540089x540089, hits 0
+period 10 vig-type     : constraints 14, keyword-alphabet pairs tested 540089x540089, hits 0
+period 10 beaufort-type: constraints 14, keyword-alphabet pairs tested 540089x540089, hits 0
+period 11 vig-type     : constraints 13, keyword-alphabet pairs tested 540089x540089, hits 0
+period 11 beaufort-type: constraints 13, keyword-alphabet pairs tested 540089x540089, hits 0
+period 12 vig-type     : constraints 12, keyword-alphabet pairs tested 540089x540089, hits 0
+period 12 beaufort-type: constraints 12, keyword-alphabet pairs tested 540089x540089, hits 0
+period 13 vig-type     : constraints 11, keyword-alphabet pairs tested 540089x540089, hits 0
+period 13 beaufort-type: constraints 11, keyword-alphabet pairs tested 540089x540089, hits 0
+period 14 vig-type     : constraints 11, keyword-alphabet pairs tested 540089x540089, hits 0
+period 14 beaufort-type: constraints 11, keyword-alphabet pairs tested 540089x540089, hits 0
+period 15 vig-type     : constraints  9, keyword-alphabet pairs tested 540089x540089, hits 0
+period 15 beaufort-type: constraints  9, keyword-alphabet pairs tested 540089x540089, hits 0
+period 16: only 8 constraints, skipped
+total hits 0

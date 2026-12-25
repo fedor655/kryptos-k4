@@ -1,0 +1,9 @@
+max matches out of 24 (chance level: ~1; >=10 would be decisive):
+(8, 'gettysburg', 0, 965, 'beau:P=STD,C=STD', 'KA')
+(7, 'gettysburg', 0, 814, 'vig:P=KA,C=STD', 'STD')
+(6, 'reagan_1987', 1, 215, 'beau:P=KA,C=KA', 'STD')
+(6, 'reagan_1987', 1, 33, 'beau:P=KA,C=KA', 'STD')
+(6, 'reagan_1987', 0, 205, 'var:P=STD,C=KA', 'STD')
+(6, 'reagan_1987', 0, 23, 'var:P=STD,C=KA', 'STD')
+(6, 'preamble', 1, 132, 'beau:P=STD,C=STD', 'KA')
+(6, 'preamble', 0, 184, 'vig:P=KA,C=STD', 'STD')

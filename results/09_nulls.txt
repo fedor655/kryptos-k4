@@ -1,0 +1,2 @@
+letters that could be nulls (not used as crib ciphertext): ABCDEHIJOUWX
+configurations tested: 516  hits (>=6 collisions, <=1 slip): 0

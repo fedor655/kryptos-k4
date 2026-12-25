@@ -1,0 +1,16 @@
+STD pairs starting at parity 0, rule c1=p1+k,c2=p2-k : pairs with one consistent key letter 1/11
+STD pairs starting at parity 0, rule c1=p2+k,c2=p1-k : pairs with one consistent key letter 1/11
+STD pairs starting at parity 0, rule c1=p1+k,c2=p2+k : pairs with one consistent key letter 0/11
+STD pairs starting at parity 0, rule c1=k-p1,c2=k-p2 : pairs with one consistent key letter 1/11
+STD pairs starting at parity 1, rule c1=p1+k,c2=p2-k : pairs with one consistent key letter 0/11
+STD pairs starting at parity 1, rule c1=p2+k,c2=p1-k : pairs with one consistent key letter 0/11
+STD pairs starting at parity 1, rule c1=p1+k,c2=p2+k : pairs with one consistent key letter 1/11
+STD pairs starting at parity 1, rule c1=k-p1,c2=k-p2 : pairs with one consistent key letter 2/11
+KA pairs starting at parity 0, rule c1=p1+k,c2=p2-k : pairs with one consistent key letter 0/11
+KA pairs starting at parity 0, rule c1=p2+k,c2=p1-k : pairs with one consistent key letter 0/11
+KA pairs starting at parity 0, rule c1=p1+k,c2=p2+k : pairs with one consistent key letter 0/11
+KA pairs starting at parity 0, rule c1=k-p1,c2=k-p2 : pairs with one consistent key letter 0/11
+KA pairs starting at parity 1, rule c1=p1+k,c2=p2-k : pairs with one consistent key letter 1/11
+KA pairs starting at parity 1, rule c1=p2+k,c2=p1-k : pairs with one consistent key letter 1/11
+KA pairs starting at parity 1, rule c1=p1+k,c2=p2+k : pairs with one consistent key letter 0/11
+KA pairs starting at parity 1, rule c1=k-p1,c2=k-p2 : pairs with one consistent key letter 0/11

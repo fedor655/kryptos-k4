@@ -1,0 +1,13 @@
+perms: 129816
+period  1: null mean 0.0361 sd 0.0000 max-null 0.0361 | best observed 0.0361 (z=1.0) 2nd 0.0361; #>0.0361: 0 (expected by chance ~13)
+period  2: null mean 0.0361 sd 0.0028 max-null 0.0497 | best observed 0.0502 (z=5.1) 2nd 0.0484; #>0.0491: 1 (expected by chance ~13)
+period  3: null mean 0.0361 sd 0.0039 max-null 0.0534 | best observed 0.0582 (z=5.7) 2nd 0.0554; #>0.0526: 18 (expected by chance ~13)
+period  4: null mean 0.0361 sd 0.0048 max-null 0.0609 | best observed 0.0588 (z=4.7) 2nd 0.0572; #>0.0570: 4 (expected by chance ~13)
+period  5: null mean 0.0361 sd 0.0056 max-null 0.0630 | best observed 0.0648 (z=5.1) 2nd 0.0643; #>0.0585: 23 (expected by chance ~13)
+period  6: null mean 0.0361 sd 0.0063 max-null 0.0760 | best observed 0.0649 (z=4.5) 2nd 0.0638; #>0.0615: 8 (expected by chance ~13)
+period  7: null mean 0.0360 sd 0.0070 max-null 0.0704 | best observed 0.0751 (z=5.6) 2nd 0.0751; #>0.0667: 153 (expected by chance ~13)
+period  8: null mean 0.0361 sd 0.0076 max-null 0.0737 | best observed 0.0714 (z=4.7) 2nd 0.0714; #>0.0708: 2 (expected by chance ~13)
+period  9: null mean 0.0361 sd 0.0082 max-null 0.0756 | best observed 0.0772 (z=5.0) 2nd 0.0747; #>0.0734: 5 (expected by chance ~13)
+period 10: null mean 0.0361 sd 0.0088 max-null 0.0811 | best observed 0.0861 (z=5.7) 2nd 0.0811; #>0.0772: 5 (expected by chance ~13)
+period 11: null mean 0.0361 sd 0.0092 max-null 0.0761 | best observed 0.0801 (z=4.8) 2nd 0.0779; #>0.0743: 7 (expected by chance ~13)
+period 12: null mean 0.0360 sd 0.0097 max-null 0.0896 | best observed 0.0827 (z=4.8) 2nd 0.0813; #>0.0820: 1 (expected by chance ~13)

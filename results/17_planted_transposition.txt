@@ -1,0 +1,2 @@
+planted A (Quagmire III ABSCISSA + columnar w7): HIT col w=7 var=0 model=vig:P=KA,C=KA conv=A period=8 collisions=16 perm: 14 41 69 0 83 55 28 15 42 70 1 84 56 29 16 43 71 2 85 57 30 17 44 72 3 86 58 31 18 45  tested 30240 permutations (x12 models x2 conventions x14 periods), hits 2
+planted B (decimation + Beaufort PALIMPSEST): HIT rec975 model=beau:P=STD,C=STD conv=B period=10 collisions=15 perm: 5 16 27 38 49 60 71 82 93 7 18 29 40 51 62 73 84 95 9 20 31 42 53 64 75 86 0 11 22 33 44  tested 129816 permutations (x12 models x2 conventions x14 periods), hits 2

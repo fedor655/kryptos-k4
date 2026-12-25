@@ -1,0 +1,8 @@
+REAL: best alphabets (count of 24 shifts inside a 5-wide window):
+(18, 'kw', 'STD', 'vig', 'ARCHSAINT', 'ARCHSINTBDEFGJKLMOPQUVWXYZ', 10)
+(17, 'kw', 'STD', 'beau', 'INSTRUCTORSHIP', 'INSTRUCOHPABDEFGJKLMQVWXYZ', 17)
+(16, 'kw', 'kw', 'vig', 'BLACKMAIL', 'BLACKMIDEFGHJNOPQRSTUVWXYZ', 24)
+(16, 'KA', 'kw', 'beau', 'PUEBLOIZATION', 'PUEBLOIZATNCDFGHJKMQRSVWXY', 24)
+(15, 'kw', 'kw', 'beau', 'KALLISARVOISIA', 'KALISRVOBCDEFGHJMNPQTUWXYZ', 23)
+(15, 'KA', 'kw', 'vig', 'FUGIENT', 'FUGIENTABCDHJKLMOPQRSVWXYZ', 13)
+null maxima (random cipher letters): [15, 17, 19, 16, 17, 18]

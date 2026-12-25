@@ -1,0 +1,1 @@
+mask + linear ciphertext feedback, consistent parameter sets: []

@@ -1,0 +1,2 @@
+observed max period-7 col IoC over all structured perms: 0.0751
+null (random shuffles of K4, same perms): mean max 0.0726 sd 0.0037 range 0.067 0.0814 frac>=obs 0.3
