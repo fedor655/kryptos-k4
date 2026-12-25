@@ -1,0 +1,51 @@
+P-role alphabets: 54,334   C-role alphabets: 54,334
+period  1 (23 checks): cumulative hits 0
+period  2 (22 checks): cumulative hits 0
+period  3 (21 checks): cumulative hits 0
+period  4 (20 checks): cumulative hits 0
+period  5 (19 checks): cumulative hits 0
+period  6 (18 checks): cumulative hits 0
+period  7 (17 checks): cumulative hits 0
+period  8 (16 checks): cumulative hits 0
+period  9 (15 checks): cumulative hits 0
+period 10 (14 checks): cumulative hits 0
+period 11 (13 checks): cumulative hits 0
+period 12 (12 checks): cumulative hits 0
+period 13 (11 checks): cumulative hits 0
+period 14 (11 checks): cumulative hits 0
+period 15 (9 checks): cumulative hits 0
+period 16 (8 checks): cumulative hits 0
+period 17 (7 checks): cumulative hits 0
+period 18 (7 checks): cumulative hits 0
+period 19 (9 checks): cumulative hits 0
+period 20 (11 checks): cumulative hits 0
+period 21 (11 checks): cumulative hits 0
+period 22 (9 checks): cumulative hits 0
+period 23 (7 checks): cumulative hits 0
+
+consistent systems: NONE
+period  2 (22 checks) done, hits so far 0  (4s)
+period  3 (21 checks) done, hits so far 0  (10s)
+period  4 (20 checks) done, hits so far 0  (17s)
+period  5 (19 checks) done, hits so far 0  (27s)
+period  6 (18 checks) done, hits so far 0  (38s)
+period  7 (17 checks) done, hits so far 0  (53s)
+period  8 (16 checks) done, hits so far 0  (67s)
+period  9 (15 checks) done, hits so far 0  (84s)
+period 10 (14 checks) done, hits so far 0  (102s)
+period 11 (13 checks) done, hits so far 0  (122s)
+period 12 (12 checks) done, hits so far 0  (143s)
+period 13 (11 checks) done, hits so far 0  (166s)
+period 14 (11 checks) done, hits so far 0  (189s)
+period 15 (9 checks) done, hits so far 0  (211s)
+period 16 (8 checks) done, hits so far 0  (234s)
+period 17 (7 checks) done, hits so far 85  (258s)
+period 18 (7 checks) done, hits so far 265  (284s)
+period 19 (9 checks) done, hits so far 265  (314s)
+period 20 (11 checks) done, hits so far 265  (347s)
+period 21 (11 checks) done, hits so far 265  (384s)
+period 22 (9 checks) done, hits so far 265  (417s)
+period 23 (7 checks) done, hits so far 771  (450s)
+
+consistent progressive-key systems: [(17, 0, 5, 'Vig', 'mask^-1(BRYANCDE)->AZ', 'AZ->mask^-1(SATIFYNG)'), (17, 0, 8, 'Beau', 'mask(CHEMISTR)->AZ', 'KA->mask^-1(NYAPTIBC)'), (17, 0, 11, 'Vig', 'mask^-1(LAKSHMNR)->AZ', 'KA->mask(BAILEYCD)'), (17, 0, 23, 'Vig', 'mask^-1(HIGLYABC)->AZ', 'AZ->mask^-1(SHOALVEN)'), (17, 0, 24, 'Vig', 'mask(SENITVYA)->KA', 'AZ->mask^-1(BANKIGCD)'), (17, 1, 5, 'Vig', 'mask^-1(BRYANCDE)->AZ', 'AZ->mask^-1(SATIFYNG)'), (17, 1, 8, 'Beau', 'mask(CHEMISTR)->AZ', 'KA->mask^-1(NYAPTIBC)'), (17, 1, 11, 'Vig', 'mask^-1(LAKSHMNR)->AZ', 'KA->mask(BAILEYCD)'), (17, 1, 23, 'Vig', 'mask^-1(HIGLYABC)->AZ', 'AZ->mask^-1(SHOALVEN)'), (17, 1, 24, 'Vig', 'mask(SENITVYA)->KA', 'AZ->mask^-1(BANKIGCD)'), (17, 2, 5, 'Vig', 'mask^-1(BRYANCDE)->AZ', 'AZ->mask^-1(SATIFYNG)'), (17, 2, 8, 'Beau', 'mask(CHEMISTR)->AZ', 'KA->mask^-1(NYAPTIBC)'), (17, 2, 11, 'Vig', 'mask^-1(LAKSHMNR)->AZ', 'KA->mask(BAILEYCD)'), (17, 2, 23, 'Vig', 'mask^-1(HIGLYABC)->AZ', 'AZ->mask^-1(SHOALVEN)'), (17, 2, 24, 'Vig', 'mask(SENITVYA)->KA', 'AZ->mask^-1(BANKIGCD)'), (17, 3, 5, 'Vig', 'mask^-1(BRYANCDE)->AZ', 'AZ->mask^-1(SATIFYNG)'), (17, 3, 8, 'Beau', 'mask(CHEMISTR)->AZ', 'KA->mask^-1(NYAPTIBC)'), (17, 3, 11, 'Vig', 'mask^-1(LAKSHMNR)->AZ', 'KA->mask(BAILEYCD)'), (17, 3, 23, 'Vig', 'mask^-1(HIGLYABC)->AZ', 'AZ->mask^-1(SHOALVEN)'), (17, 3, 24, 'Vig', 'mask(SENITVYA)->KA', 'AZ->mask^-1(BANKIGCD)')]
+exit=0

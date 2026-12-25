@@ -1,0 +1,28 @@
+K4 шифртекст: OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR
+  Vig/AZ>AZ    BLZCDCYYGCKAZ MUYKLGKORNA
+  Vig/AZ>KA    IRJDHGMIMJAON SYMLWRQOYBQ
+  Vig/KA>AZ    UELRXLONZVDMO FNOEEADIAGK
+  Vig/KA>KA    BKVSBPCXFCTAC LRCFPLJIHUA
+  Beau/AZ>AZ   JLJODEGKUKKKL OCGGBGOKTRU
+  Beau/AZ>KA   QRTPHIUUARAYZ UGUHMRUKAFK
+  Beau/KA>AZ   QSXZJVQVBRRYW VJQMIMVQKYK
+  Beau/KA>KA   XYHANZEFHYHMK BNENTXBQRMA
+  VarB/AZ>AZ   ZPBYXYCCUYQAB OGCQPUQMJNA
+  VarB/AZ>KA   SJRXTUOSORAMN ICOPEJKMCZK
+  VarB/KA>AZ   GWPJDPMNBFXOM VNMWWAXSAUQ
+  VarB/KA>KA   ZQFIZLYDVYHAY PJYVLPRSTGA
+
+==============================================================================
+T4. Генераторы ключа: LCG x->(a*x+b) mod m и квадратичный x->(x^2+c) mod m, ключ = x mod 26
+==============================================================================
+  LCG: m=2..130, состояний 72,505,224 x 12 таблиц, совпадений 0  (50 c)
+  квадратичный: m=2..1199, состояний 575,280,199 x 12 таблиц, совпадений 0
+  рекуррентный ключ k[i+1]=a*k[i]+b mod 26: совместимых 0
+
+==============================================================================
+T5. Синтез формул от позиции: t = a*u + b*v + c  и  t = a*u + периодический ключ (L<=17)
+==============================================================================
+  базовых векторов: 33244
+  одночленных совпадений 0, двучленных 0  (7 c)
+  формула + периодический ключ L=1..17: совпадений 0  (28 c)
+  контроль (подложенное 3*T(n)+период 7 находится): True

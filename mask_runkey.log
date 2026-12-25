@@ -1,0 +1,19 @@
+P-role alphabets: 54,334   C-role alphabets: 54,334
+K1                     done (10s), hits so far 0
+K2                     done (71s), hits so far 0
+K3                     done (127s), hits so far 0
+K1K2K3                 done (255s), hits so far 0
+sculpture cipher       done (401s), hits so far 0
+tableau                done (534s), hits so far 0
+morse                  done (552s), hits so far 0
+K1 rev                 done (564s), hits so far 0
+K2 rev                 done (625s), hits so far 0
+K3 rev                 done (680s), hits so far 0
+K1K2K3 rev             done (806s), hits so far 0
+sculpture cipher rev   done (950s), hits so far 0
+tableau rev            done (1084s), hits so far 0
+morse rev              done (1105s), hits so far 0
+
+27,016 (source, naming, offset, form) settings x 54,334 x 54,334 alphabet pairs
+consistent: NONE
+exit=0

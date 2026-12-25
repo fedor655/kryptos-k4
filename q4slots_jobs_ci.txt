@@ -1,0 +1,23 @@
+k4 cio 0 0 8
+k4 cia 2 0 8
+k4 cio 2 0 8
+k4 cia 3 0 8
+k4 cio 3 0 8
+k4 cia 6 0 8 4000000
+k4 cio 6 0 8 4000000
+k4 cia 7 0 8
+k4 cio 7 0 8
+k4 cia 11 0 8
+k4 cio 11 0 8
+k4 cia 12 0 8
+k4 cia 18 0 8 4000000
+k4 cia 22 0 8 4000000
+k4 cio 22 0 8 4000000
+k4 cia 23 0 8
+k4 cio 23 0 8
+k4 cia 24 0 8
+k4 cio 24 0 8
+control 34 cia 3 0 8
+control 21 cio 7 0 8
+control 5 cia 24 0 8
+control 12 cia 6 0 8 4000000
