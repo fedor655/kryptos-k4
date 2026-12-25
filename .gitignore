@@ -1,0 +1,14 @@
+# scratch, corpora and binaries are rebuilt by src/build.sh
+src/work/
+corpora/
+__pycache__/
+*.pyc
+src/tcheck
+src/tcheck_slip
+src/tcheck26
+src/drag
+src/kwsum
+src/kwsum_big
+src/q4sa
+src/q4beam
+src/q4sa2
