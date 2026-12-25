@@ -1,0 +1,2 @@
+('rows', (6, 'B')): consistent 0 (12s) 
+('rows', (5, 'B')): consistent 0 (279s) 
