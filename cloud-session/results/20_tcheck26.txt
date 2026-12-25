@@ -1,0 +1,2 @@
+9312 decimations + 8436 K3-style rotations
+tested 35496 permutations (x12 models x2 conventions x26 periods), hits 0

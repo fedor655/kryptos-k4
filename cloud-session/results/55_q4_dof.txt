@@ -1,0 +1,7 @@
+period 8: components 5, shift constraints 2 [[0, 25, 0, 0, 1, 0, 0, 25], [0, 25, 0, 1, 0, 0, 0, 0]], free parameters 9
+period 13: components 5, shift constraints 2 , free parameters 14
+period 16: components 5, shift constraints 2 , free parameters 17
+period 18: components 5, shift constraints 2 , free parameters 19
+period 19: components 5, shift constraints 1 , free parameters 21
+period 20: components 5, shift constraints 2 , free parameters 21
+general rule: free parameters = (#distinct crib cipher letters) + 13 + p - 24 - 2 when the 24 equations are independent

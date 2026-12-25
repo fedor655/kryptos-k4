@@ -1,0 +1,2 @@
+overlay placements with all 24 crib cells covered: 386
+hits (DIRECT with >=8 of 24 matching, or any mask-consistent): 0

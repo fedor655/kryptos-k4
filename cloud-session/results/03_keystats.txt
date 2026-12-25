@@ -1,0 +1,15 @@
+model, key IoC (random exp 0.0385, sd~0.0116), distinct values, top counts
+vig:P=STD,C=STD        0.0471 distinct=14 top=[(2, 3), (24, 3), (10, 3), (11, 2)]
+beau:P=STD,C=STD       0.0797 distinct=12 top=[(10, 5), (6, 4), (14, 3), (9, 2)]
+var:P=STD,C=STD        0.0471 distinct=14 top=[(24, 3), (2, 3), (16, 3), (15, 2)]
+vig:P=STD,C=KA         0.0326 distinct=16 top=[(12, 3), (8, 2), (17, 2), (9, 2)]
+beau:P=STD,C=KA        0.0652 distinct=14 top=[(20, 5), (17, 3), (0, 3), (7, 2)]
+var:P=STD,C=KA         0.0326 distinct=16 top=[(14, 3), (18, 2), (9, 2), (17, 2)]
+vig:P=KA,C=STD         0.0362 distinct=16 top=[(4, 3), (14, 3), (11, 2), (13, 2)]
+beau:P=KA,C=STD        0.0616 distinct=13 top=[(16, 4), (21, 4), (9, 2), (17, 2)]
+var:P=KA,C=STD         0.0362 distinct=16 top=[(22, 3), (12, 3), (15, 2), (13, 2)]
+vig:P=KA,C=KA          0.0399 distinct=16 top=[(2, 4), (1, 2), (15, 2), (5, 2)]
+beau:P=KA,C=KA         0.0435 distinct=14 top=[(7, 3), (13, 3), (23, 2), (24, 2)]
+var:P=KA,C=KA          0.0399 distinct=16 top=[(24, 4), (25, 2), (11, 2), (21, 2)]
+observed max IoC 0.0797  null: median 0.0543 95% 0.0761 99% 0.087 p= 0.03485
+null w/ English letter freq: median 0.0543 95% 0.0761 99% 0.0906 p= 0.0359

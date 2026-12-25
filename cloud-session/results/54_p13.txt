@@ -1,0 +1,106 @@
+p=13 plain STD e=+1: 5 distinct candidates, components=2; best:
+    revealed=40 avgloglik=-3.24 B.RS...KB.A.OKBO.....EASTNORTHEASTTB..NK.L.H.LS....I..HRRT..L.EBERLINCLOCK.K.HH.IL.HC.KRCLR..RB.E
+    revealed=37 avgloglik=-3.09 C.....EKB.A...C.R...LEASTNORTHEASTTCERN.BO.HNL..T.RI..H.....ONKBERLINCLOCKT..H..IO..I.KRIO.H..B.K
+    revealed=34 avgloglik=-3.02 ...R.ITKB.A.....A....EASTNORTHEASTT.TAN...OHBLR.N.AIIHH......B.BERLINCLOCKN.OHE.I.LE..KR....K.B..
+    revealed=33 avgloglik=-3.14 NK....HKBCAL..N.SLB..EASTNORTHEASTTNHSN....H.L.O..SI..H..EIL...BERLINCLOCK...H.BI.....KR......BO.
+    revealed=30 avgloglik=-3.09 ..L....KBTA.........AEASTNORTHEASTT...N....H.L.....I.NHLL......BERLINCLOCK...HC.I.RCEOKRE.LBILB..
+p=13 plain STD e=-1: 5 distinct candidates, components=2; best:
+    revealed=40 avgloglik=-3.24 B.RS...KB.A.OKBO.....EASTNORTHEASTTB..NK.L.H.LS....I..HRRT..L.EBERLINCLOCK.K.HH.IL.HC.KRCLR..RB.E
+    revealed=37 avgloglik=-3.09 C.....EKB.A...C.R...LEASTNORTHEASTTCERN.BO.HNL..T.RI..H.....ONKBERLINCLOCKT..H..IO..I.KRIO.H..B.K
+    revealed=34 avgloglik=-3.02 ...R.ITKB.A.....A....EASTNORTHEASTT.TAN...OHBLR.N.AIIHH......B.BERLINCLOCKN.OHE.I.LE..KR....K.B..
+    revealed=33 avgloglik=-3.14 NK....HKBCAL..N.SLB..EASTNORTHEASTTNHSN....H.L.O..SI..H..EIL...BERLINCLOCK...H.BI.....KR......BO.
+    revealed=30 avgloglik=-3.09 ..L....KBTA.........AEASTNORTHEASTT...N....H.L.....I.NHLL......BERLINCLOCK...HC.I.RCEOKRE.LBILB..
+p=13 plain KA e=+1: no injective solution
+p=13 plain KA e=-1: no injective solution
+p=13 cipher STD e=+1: no injective solution
+p=13 cipher STD e=-1: no injective solution
+p=13 cipher KA e=+1: no injective solution
+p=13 cipher KA e=-1: no injective solution
+p=16 plain STD e=+1: consistent but 5 free offsets (too many to pin down)
+p=16 plain STD e=-1: consistent but 5 free offsets (too many to pin down)
+p=16 plain KA e=+1: consistent but 5 free offsets (too many to pin down)
+p=16 plain KA e=-1: consistent but 5 free offsets (too many to pin down)
+p=16 cipher STD e=+1: consistent but 6 free offsets (too many to pin down)
+p=16 cipher STD e=-1: consistent but 6 free offsets (too many to pin down)
+p=16 cipher KA e=+1: consistent but 6 free offsets (too many to pin down)
+p=16 cipher KA e=-1: consistent but 6 free offsets (too many to pin down)
+p=18 plain STD e=+1: consistent but 6 free offsets (too many to pin down)
+p=18 plain STD e=-1: consistent but 6 free offsets (too many to pin down)
+p=18 plain KA e=+1: consistent but 6 free offsets (too many to pin down)
+p=18 plain KA e=-1: consistent but 6 free offsets (too many to pin down)
+p=19 plain STD e=+1: consistent but 5 free offsets (too many to pin down)
+p=19 plain STD e=-1: consistent but 5 free offsets (too many to pin down)
+p=19 plain KA e=+1: consistent but 5 free offsets (too many to pin down)
+p=19 plain KA e=-1: consistent but 5 free offsets (too many to pin down)
+p=19 cipher STD e=+1: consistent but 6 free offsets (too many to pin down)
+p=19 cipher STD e=-1: consistent but 6 free offsets (too many to pin down)
+p=19 cipher KA e=+1: consistent but 6 free offsets (too many to pin down)
+p=19 cipher KA e=-1: consistent but 6 free offsets (too many to pin down)
+p=20 plain STD e=+1: no injective solution
+p=20 plain STD e=-1: no injective solution
+p=20 plain KA e=+1: 4 distinct candidates, components=2; best:
+    revealed=22 avgloglik=-3.11 ..ISS.K.RL...T.......EASTNORTHEAST.........A....C.HK.........E.BERLINCLOCK........C..CCAISTSAK...
+    revealed=21 avgloglik=-3.13 ..ISH.K.RK..NT.......EASTNORTHEAST........BE.....I.K.........E.BERLINCLOCK..........B..AISTHEK...
+    revealed=20 avgloglik=-3.20 ..IS.CKCR.C..T.......EASTNORTHEAST.......C..HB...N.K.........E.BERLINCLOCK.........T...AIST..K...
+    revealed=18 avgloglik=-3.07 .BIS..K.RN..RT.......EASTNORTHEAST.............H...KA........E.BERLINCLOCK.......S.....AIST..K...
+p=20 plain KA e=-1: 4 distinct candidates, components=2; best:
+    revealed=22 avgloglik=-3.11 ..ISS.K.RL...T.......EASTNORTHEAST.........A....C.HK.........E.BERLINCLOCK........C..CCAISTSAK...
+    revealed=21 avgloglik=-3.13 ..ISH.K.RK..NT.......EASTNORTHEAST........BE.....I.K.........E.BERLINCLOCK..........B..AISTHEK...
+    revealed=20 avgloglik=-3.20 ..IS.CKCR.C..T.......EASTNORTHEAST.......C..HB...N.K.........E.BERLINCLOCK.........T...AIST..K...
+    revealed=18 avgloglik=-3.07 .BIS..K.RN..RT.......EASTNORTHEAST.............H...KA........E.BERLINCLOCK.......S.....AIST..K...
+p=20 cipher STD e=+1: 104 distinct candidates, components=3; best:
+    revealed=18 avgloglik=-3.54 ..TS....Y..H.T.......EASTNORTHEAST.......FCL.YBA..T.JR.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.55 ..IS....Y..S.T.......EASTNORTHEAST.......FRL.YBA..T.JC.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.58 ..WS....Y..E.T.......EASTNORTHEAST.......FFL.YBA..T.JO.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.59 ..SS....Y..I.T.......EASTNORTHEAST.......FBL.YBA..T.JS.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.59 ..ES....Y..W.T.......EASTNORTHEAST.......FNL.YBA..T.JG.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.64 ..CS....Y..Y.T.......EASTNORTHEAST.......FLL.YBA..T.JI.......E.BERLINCLOCK...........TZ......K...
+p=20 cipher STD e=-1: 104 distinct candidates, components=3; best:
+    revealed=18 avgloglik=-3.54 ..TS....Y..H.T.......EASTNORTHEAST.......FCL.YBA..T.JR.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.55 ..IS....Y..S.T.......EASTNORTHEAST.......FRL.YBA..T.JC.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.58 ..WS....Y..E.T.......EASTNORTHEAST.......FFL.YBA..T.JO.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.59 ..SS....Y..I.T.......EASTNORTHEAST.......FBL.YBA..T.JS.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.59 ..ES....Y..W.T.......EASTNORTHEAST.......FNL.YBA..T.JG.......E.BERLINCLOCK...........TZ......K...
+    revealed=18 avgloglik=-3.64 ..CS....Y..Y.T.......EASTNORTHEAST.......FLL.YBA..T.JI.......E.BERLINCLOCK...........TZ......K...
+p=20 cipher KA e=+1: 91 distinct candidates, components=3; best:
+    revealed=18 avgloglik=-3.29 ..NS....I..U.T.......EASTNORTHEAST.......FWT.QPL..I.YH.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.30 ..WS....I..L.T.......EASTNORTHEAST.......FRT.QPL..I.YD.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.30 ..SS....I..B.T.......EASTNORTHEAST.......FDT.QPL..I.YR.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.31 ..YS....I..F.T.......EASTNORTHEAST.......FST.QPL..I.YO.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.32 ..ES....I..P.T.......EASTNORTHEAST.......FIT.QPL..I.YV.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.34 ..OS....I..C.T.......EASTNORTHEAST.......FCT.QPL..I.YY.......E.BERLINCLOCK...........ES......K...
+p=20 cipher KA e=-1: 91 distinct candidates, components=3; best:
+    revealed=18 avgloglik=-3.29 ..NS....I..U.T.......EASTNORTHEAST.......FWT.QPL..I.YH.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.30 ..WS....I..L.T.......EASTNORTHEAST.......FRT.QPL..I.YD.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.30 ..SS....I..B.T.......EASTNORTHEAST.......FDT.QPL..I.YR.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.31 ..YS....I..F.T.......EASTNORTHEAST.......FST.QPL..I.YO.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.32 ..ES....I..P.T.......EASTNORTHEAST.......FIT.QPL..I.YV.......E.BERLINCLOCK...........ES......K...
+    revealed=18 avgloglik=-3.34 ..OS....I..C.T.......EASTNORTHEAST.......FCT.QPL..I.YY.......E.BERLINCLOCK...........ES......K...
+p=23 plain STD e=+1: consistent but 6 free offsets (too many to pin down)
+p=23 plain STD e=-1: consistent but 6 free offsets (too many to pin down)
+p=23 plain KA e=+1: consistent but 6 free offsets (too many to pin down)
+p=23 plain KA e=-1: consistent but 6 free offsets (too many to pin down)
+p=23 cipher STD e=+1: consistent but 7 free offsets (too many to pin down)
+p=23 cipher STD e=-1: consistent but 7 free offsets (too many to pin down)
+p=23 cipher KA e=+1: consistent but 7 free offsets (too many to pin down)
+p=23 cipher KA e=-1: consistent but 7 free offsets (too many to pin down)
+p=24 plain STD e=+1: consistent but 8 free offsets (too many to pin down)
+p=24 plain STD e=-1: consistent but 8 free offsets (too many to pin down)
+p=24 plain KA e=+1: consistent but 8 free offsets (too many to pin down)
+p=24 plain KA e=-1: consistent but 8 free offsets (too many to pin down)
+p=24 cipher STD e=+1: consistent but 9 free offsets (too many to pin down)
+p=24 cipher STD e=-1: consistent but 9 free offsets (too many to pin down)
+p=24 cipher KA e=+1: consistent but 9 free offsets (too many to pin down)
+p=24 cipher KA e=-1: consistent but 9 free offsets (too many to pin down)
+p=25 plain STD e=+1: consistent but 10 free offsets (too many to pin down)
+p=25 plain STD e=-1: consistent but 10 free offsets (too many to pin down)
+p=25 plain KA e=+1: consistent but 10 free offsets (too many to pin down)
+p=25 plain KA e=-1: consistent but 10 free offsets (too many to pin down)
+p=26 plain STD e=+1: consistent but 12 free offsets (too many to pin down)
+p=26 plain STD e=-1: consistent but 12 free offsets (too many to pin down)
+p=26 plain KA e=+1: consistent but 12 free offsets (too many to pin down)
+p=26 plain KA e=-1: consistent but 12 free offsets (too many to pin down)
+p=26 cipher STD e=+1: consistent but 13 free offsets (too many to pin down)
+p=26 cipher STD e=-1: consistent but 13 free offsets (too many to pin down)
+p=26 cipher KA e=+1: consistent but 13 free offsets (too many to pin down)
+p=26 cipher KA e=-1: consistent but 13 free offsets (too many to pin down)

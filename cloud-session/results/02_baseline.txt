@@ -1,0 +1,56 @@
+== implied key streams (positions 22-34 | 64-74) ==
+vig:P=STD,C=STD        asSTD BLZCDCYYGCKAZ | MUYKLGKORNA   asKA REZYPYXXSYDKZ | FQXDESDHLGK
+                        1 11 25  2  3  2 24 24  6  2 10  0 25 12 20 24 10 11  6 10 14 17 13  0
+beau:P=STD,C=STD       asSTD JLJODEGKUKKKL | OCGGBGOKTRU   asKA CECHPTSDQDDDE | HYSSRSHDNLQ
+                        9 11  9 14  3  4  6 10 20 10 10 10 11 14  2  6  6  1  6 14 10 19 17 20
+var:P=STD,C=STD        asSTD ZPBYXYCCUYQAB | OGCQPUQMJNA   asKA ZIRXWXYYQXJKR | HSYJIQJFCGK
+                       25 15  1 24 23 24  2  2 20 24 16  0  1 14  6  2 16 15 20 16 12  9 13  0
+vig:P=STD,C=KA         asSTD IRJDHGMIMJAON | SYMLWRQOYBQ   asKA BLCPASFBFCKHG | MXFEVLJHXRJ
+                        8 17  9  3  7  6 12  8 12  9  0 14 13 18 24 12 11 22 17 16 14 24  1 16
+beau:P=STD,C=KA        asSTD QRTPHIUUARAYZ | UGUHMRUKAFK   asKA JLNIABQQKLKXZ | QSQAFLQDKOD
+                       16 17 19 15  7  8 20 20  0 17  0 24 25 20  6 20  7 12 17 20 10  0  5 10
+var:P=STD,C=KA         asSTD SJRXTUOSORAMN | ICOPEJKMCZK   asKA MCLWNQHMHLKFG | BYHITCDFYZD
+                       18  9 17 23 19 20 14 18 14 17  0 12 13  8  2 14 15  4  9 10 12  2 25 10
+vig:P=KA,C=STD         asSTD UELRXLONZVDMO | FNOEEADIAGK   asKA QTELWEHGZUPFH | OGHTTKPBKSD
+                       20  4 11 17 23 11 14 13 25 21  3 12 14  5 13 14  4  4  0  3  8  0  6 10
+beau:P=KA,C=STD        asSTD QSXZJVQVBRRYW | VJQMIMVQKYK   asKA JMWZCUJURLLXV | UCJFBFUJDXD
+                       16 18 23 25  9 21 16 21  1 17 17 24 22 21  9 16 12  8 12 21 16 10 24 10
+var:P=KA,C=STD         asSTD GWPJDPMNBFXOM | VNMWWAXSAUQ   asKA SVICPIFGROWHF | UGFVVKWMKQJ
+                        6 22 15  9  3 15 12 13  1  5 23 14 12 21 13 12 22 22  0 23 18  0 20 16
+vig:P=KA,C=KA          asSTD BKVSBPCXFCTAC | LRCFPLJIHUA   asKA RDUMRIYWOYNKY | ELYOIECBAQK
+                        1 10 21 18  1 15  2 23  5  2 19  0  2 11 17  2  5 15 11  9  8  7 20  0
+beau:P=KA,C=KA         asSTD XYHANZEFHYHMK | BNENTXBQRMA   asKA WXAKGZTOAXAFD | RGTGNWRJLFK
+                       23 24  7  0 13 25  4  5  7 24  7 12 10  1 13  4 13 19 23  1 16 17 12  0
+var:P=KA,C=KA          asSTD ZQFIZLYDVYHAY | PJYVLPRSTGA   asKA ZJOBZEXPUXAKX | ICXUEILMNSK
+                       25 16  5  8 25 11 24  3 21 24  7  0 24 15  9 24 21 11 15 17 18 19  6  0
+
+== single periodic key: which periods are consistent? ==
+vig:P=STD,C=STD        consistent periods<=48: [27, 28, 29]
+beau:P=STD,C=STD       consistent periods<=48: [27, 28, 29]
+var:P=STD,C=STD        consistent periods<=48: [27, 28, 29]
+vig:P=STD,C=KA         consistent periods<=48: [27, 28, 29]
+beau:P=STD,C=KA        consistent periods<=48: [27, 28, 29]
+var:P=STD,C=KA         consistent periods<=48: [27, 28, 29]
+vig:P=KA,C=STD         consistent periods<=48: [27, 28, 29]
+beau:P=KA,C=STD        consistent periods<=48: [27, 28, 29]
+var:P=KA,C=STD         consistent periods<=48: [27, 28, 29]
+vig:P=KA,C=KA          consistent periods<=48: [27, 28, 29]
+beau:P=KA,C=KA         consistent periods<=48: [27, 28, 29]
+var:P=KA,C=KA          consistent periods<=48: [27, 28, 29]
+
+== general polyalphabetic (independent alphabets per residue): consistent periods ==
+independent alphabets: [8, 11, 12, 13, 16, 18, 19, 20, 22, 23, 24, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 44, 46, 47, 48]
+
+== two overlaid periodic keys k_i = a[i%p] + b[i%q] (linear over Z26) ==
+vig:P=STD,C=STD        consistent (p,q) with p+q<=22: []
+beau:P=STD,C=STD       consistent (p,q) with p+q<=22: []
+var:P=STD,C=STD        consistent (p,q) with p+q<=22: []
+vig:P=STD,C=KA         consistent (p,q) with p+q<=22: []
+beau:P=STD,C=KA        consistent (p,q) with p+q<=22: []
+var:P=STD,C=KA         consistent (p,q) with p+q<=22: []
+vig:P=KA,C=STD         consistent (p,q) with p+q<=22: []
+beau:P=KA,C=STD        consistent (p,q) with p+q<=22: []
+var:P=KA,C=STD         consistent (p,q) with p+q<=22: []
+vig:P=KA,C=KA          consistent (p,q) with p+q<=22: []
+beau:P=KA,C=KA         consistent (p,q) with p+q<=22: []
+var:P=KA,C=KA          consistent (p,q) with p+q<=22: []

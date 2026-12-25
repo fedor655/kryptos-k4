@@ -1,0 +1,25 @@
+distinct permutations: 390394
+--- REAL K4
+-4.899 beau P=KA C=KA KI=KA       perm# 173926 key: DSMANSETSETAI | WLITOKEAVIU
+-4.956 beau P=KA C=KA KI=KA       perm# 168048 key: RSMAESETHETAB | WLPTOAJAVIN
+-5.021 var P=KA C=KA KI=KA        perm# 300749 key: GSSANCEONOMEP | BWWITECHDIW
+-5.029 beau P=STD C=STD KI=KA     perm# 189959 key: ZLATENTIBOONS | WTODYARMOFT
+-5.030 var P=KA C=KA KI=KA        perm# 314347 key: APERHOREISUNU | NDSAVIOUHZE
+-5.045 beau P=STD C=KA KI=STD     perm# 272802 key: YEAGERFUNUTCI | FIORIANASSW
+-5.068 beau P=KA C=KA KI=KA       perm# 165654 key: ESMANINTIETAU | WLBALAVAVIW
+-5.100 var P=STD C=KA KI=KA       perm# 189008 key: KCHALLHEOVASE | MALECOLFCAD
+-5.106 var P=KA C=KA KI=KA        perm# 207646 key: KTNANTITHEMEC | TFTITOBRAOW
+-5.109 beau P=KA C=KA KI=KA       perm# 164148 key: DSIANSERSEAAU | PLBTODEANIW
+-5.113 beau P=KA C=KA KI=KA       perm# 175450 key: RSSANWERHEBAI | GLINODJAMIU
+-5.115 var P=KA C=KA KI=KA        perm# 241500 key: HAPTATRIBEFXC | SAYSHONHEEK
+--- null 0 (shuffled ciphertext)
+-5.034 vig P=KA C=KA KI=STD       perm#  44694 key: ICATLAHAMDEUG | SBLEREONGWR
+--- null 1 (shuffled ciphertext)
+-5.083 beau P=KA C=STD KI=STD     perm#  18099 key: EDAVILLANTHUV | HBOWKNOCOLV
+--- null 2 (shuffled ciphertext)
+-4.977 beau P=STD C=KA KI=KA      perm# 274403 key: WEENSISDRAKBP | METHPAYSERV
+--- null 3 (shuffled ciphertext)
+-4.998 vig P=STD C=KA KI=KA       perm# 275554 key: WTSHEPIESTOIT | SVPIMMEREMU
+--- null 4 (shuffled ciphertext)
+-4.953 beau P=KA C=KA KI=STD      perm# 163549 key: OMOFTHYFITHSQ | BTJAOTALLON
+observed best -4.899 null bests [-5.034, -5.083, -4.977, -4.998, -4.953]

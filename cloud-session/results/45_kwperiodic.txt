@@ -1,0 +1,2 @@
+alphabets: 540087 configs: [('kw', 'kw'), ('kw', 'STD'), ('kw', 'KA'), ('STD', 'kw'), ('KA', 'kw')]
+hits: 0

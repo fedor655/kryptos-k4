@@ -1,0 +1,2 @@
+period | alignment | #equations | REAL feasible? | null feasible fraction
+(only periods where the real cribs are satisfiable are listed)

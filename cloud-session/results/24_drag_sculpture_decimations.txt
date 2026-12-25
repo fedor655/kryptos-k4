@@ -1,0 +1,2 @@
+letters: 5247978
+offsets tested 8969145, hits 0

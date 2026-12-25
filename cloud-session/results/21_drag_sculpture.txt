@@ -1,0 +1,2 @@
+3976 key texts, 998258 letters
+offsets tested 1582971, hits 0

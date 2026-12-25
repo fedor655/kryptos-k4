@@ -1,0 +1,9 @@
+best readings (English text scores about -4.3 per quadgram, random letters about -7.5):
+-5.91 ('vig:P=STD,C=STD', 'KA', 17, -1, 'JSMIHINNEIALM', 'OWNASEAPKTL')
+-5.91 ('var:P=STD,C=STD', 'KA', 17, 1, 'JSMIHINNEIALM', 'OWNASEAPKTL')
+-5.97 ('beau:P=KA,C=STD', 'KA', 1, -1, 'ECTYMSESKDDPO', 'SMEINISELPL')
+-6.09 ('vig:P=KA,C=STD', 'KA', 18, -1, 'XHARUATONWIST', 'GOTHHMIDMFB')
+-6.09 ('var:P=KA,C=STD', 'KA', 18, 1, 'XHARUATONWIST', 'GOTHHMIDMFB')
+-6.26 ('vig:P=STD,C=STD', 'KA', 21, -1, 'QDVNMNWWINEUV', 'CRWEDIEATBU')
+-6.26 ('var:P=STD,C=STD', 'KA', 21, 1, 'QDVNMNWWINEUV', 'CRWEDIEATBU')
+-6.33 ('beau:P=STD,C=STD', 'STD', 14, -1, 'FDFALKIEUEEED', 'AMIINIAEVXU')

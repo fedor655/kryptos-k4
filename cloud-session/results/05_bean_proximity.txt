@@ -1,0 +1,31 @@
+plaintext letter -> cipher letters at crib positions:
+   A -> L K
+   B -> N
+   C -> M P
+   E -> F G Y
+   H -> N
+   I -> T
+   K -> K
+   L -> V Z
+   N -> Q T
+   O -> Q F
+   R -> P P
+   S -> R S
+   T -> V R S
+same plaintext letter -> cipher letters within 4 places in A-Z: (10, 13); same cipher letter -> plaintext letters within 4: (4, 11)
+same plaintext letter -> cipher letters within 4 places in KRYPTOS alphabet: (3, 13); same cipher letter -> plaintext letters within 4: (4, 11)
+threshold 1: observed 5/13 close pairs, P(random cipher letters do as well) = 0.0126
+threshold 2: observed 5/13 close pairs, P(random cipher letters do as well) = 0.0809
+threshold 3: observed 8/13 close pairs, P(random cipher letters do as well) = 0.0115
+threshold 4: observed 10/13 close pairs, P(random cipher letters do as well) = 0.0034
+threshold 5: observed 10/13 close pairs, P(random cipher letters do as well) = 0.0155
+threshold 6: observed 10/13 close pairs, P(random cipher letters do as well) = 0.0502
+threshold 7: observed 11/13 close pairs, P(random cipher letters do as well) = 0.0445
+
+K4 index of coincidence: 0.0361
+mixed table + key drawn from  1 consecutive shifts: IoC mean 0.0664 sd 0.0072  P(IoC <= K4's) = 0.0000
+mixed table + key drawn from  3 consecutive shifts: IoC mean 0.0471 sd 0.0055  P(IoC <= K4's) = 0.0030
+mixed table + key drawn from  5 consecutive shifts: IoC mean 0.0432 sd 0.0044  P(IoC <= K4's) = 0.0270
+mixed table + key drawn from  6 consecutive shifts: IoC mean 0.0423 sd 0.0041  P(IoC <= K4's) = 0.0426
+mixed table + key drawn from 10 consecutive shifts: IoC mean 0.0402 sd 0.0035  P(IoC <= K4's) = 0.1056
+mixed table + key drawn from 26 consecutive shifts: IoC mean 0.0385 sd 0.0028  P(IoC <= K4's) = 0.2120

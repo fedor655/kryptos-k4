@@ -1,0 +1,4 @@
+planted trifid period 5: periods found feasible from the 24 known letters only: [5]
+planted trifid period 7: periods found feasible from the 24 known letters only: [7]
+planted trifid period 10: periods found feasible from the 24 known letters only: [10]
+planted trifid period 14: periods found feasible from the 24 known letters only: [14]

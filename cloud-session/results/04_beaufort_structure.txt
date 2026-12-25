@@ -1,0 +1,5 @@
+positions 22-34: [9, 11, 9, 14, 3, 4, 6, 10, 20, 10, 10, 10, 11] JLJODEGKUKKKL
+positions 64-74: [14, 2, 6, 6, 1, 6, 14, 10, 19, 17, 20] OCGGBGOKTRU
+value counts: [(10, 5), (6, 4), (14, 3), (9, 2), (11, 2), (20, 2), (3, 1), (4, 1), (2, 1), (1, 1), (19, 1), (17, 1)]
+IoC 0.0797; values inside the best window of 20 consecutive residues: 24/24; values in the best residue class mod 4: 13/24
+P(random key does as well): IoC 0.0052, window-of-20 0.0337, mod-4 class 0.0105  (each for ONE model; 12 models were looked at)

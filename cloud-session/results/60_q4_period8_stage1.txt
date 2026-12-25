@@ -1,0 +1,6 @@
+stage 1 (exhaustive DFS over the 9 crib-consistent parameters; first free shift restricted to orbit representatives 1, 2, 13 and 0 under multiplication by units mod 26)
+stage1 [0,2): leaves 243744324 kept 1000000 best 38.08 worst 25.28
+stage1 [2,3): leaves 242549846 kept 1000000 best 37.86 worst 25.35
+stage1 [13,14): leaves 328940988 kept 1000000 best 34.19 worst 25.35
+stage1 [1,2): leaves 243744324 kept 4000000 best 38.08 worst 22.80
+stage1 [2,3): leaves 242549846 kept 4000000 best 37.86 worst 22.85
