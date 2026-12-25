@@ -28,6 +28,3 @@ gromark*_surv*.txt
 __pycache__/
 *.pyc
 nul
-
-# stray Windows device-name file
-nul
