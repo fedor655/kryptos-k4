@@ -1,0 +1,12 @@
+=== блок 6 ===
+  контроль 0 (линейный, фаза 1): решения есть, совпало 90/97, оценка -0.95
+  контроль 1 (линейный, фаза 3): решения есть, совпало 67/97, оценка -1.39
+  контроль 2 (линейный, фаза 3): решения есть, совпало 90/97, оценка -0.82
+  контроль 3 (линейный, фаза 2): решения есть, совпало 73/97, оценка -1.37
+  контроль 4 (линейный, фаза 5): решения есть, совпало 79/97, оценка -1.42
+  контроль 5 (линейный, фаза 4): решения есть, совпало 90/97, оценка -0.86
+  K4: {'решения есть': 13, 'противоречие': 11}
+    фаза 1, AZ, A=0, линейный: оценка по словам -1.43 на букву | ?????PPMYIROREALITPACEASTNORTHEASTNEACASPEETOITTUALTYUKTESGEMONBERLINCLOCKSPESOURBANALAPUMOIMAG??
+    фаза 3, AZ, A=1, линейный: оценка по словам -1.46 на букву | ???UCABBDOVIDEOKNAMAGEASTNORTHEASTBRAINTHTHEAUPQUFATSDNDANYLEOFBERLINCLOCKHNXPATHNEDITODDHHEA????
+    фаза 3, AZ, A=0, линейный: оценка по словам -1.48 на букву | ???VIVEMKCPAZBESTISNTEASTNORTHEASTHHAPRELASSIERSEEMJANRUNYECHARBERLINCLOCKECDORILPABUSYCLASSW????
+    фаза 1, KA, A=0, линейный: оценка по словам -1.48 на букву | ?????AISGMILTOEMUOCTREASTNORTHEASTTRSFALORISPOLLYTOFOTVNJGKILLABERLINCLOCKITULAFTWOANNCONTISBET??
