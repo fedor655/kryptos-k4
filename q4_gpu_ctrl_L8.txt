@@ -42,31 +42,31 @@ control L=8: true plaintext 5-gram energy 241.5, LSTM 215.9
    step  19500 T=  1.08 best E    471.7 mean E    619.9 (115s)  ONFXSONFIJIPSONOFAUTTEASTNORTHEASCCTLESENFAARENFTWILSONOFACPQDEVEHCCCCLOCKGNUSESCHEBYSECONOPICSOF
    step  19999 T=  1.00 best E    471.7 mean E    617.9 (118s)  ONFXSONFIJIPSONOFAUTTEASTNORTHEASCCTLESENFAARENFTWILSONOFACPQDEVEHCCCCLOCKGNUSESCHEBYSECONOPICSOF
 Traceback (most recent call last):
-  File "C:\Users\semin\OneDrive\Рабочий стол\Проекты\kryptos-k4\q4_lstm.py", line 143, in <module>
+  File "q4_lstm.py", line 143, in <module>
     final = -lm_logprob(bestP)
              ^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+  File "Python311\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
     return func(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\OneDrive\Рабочий стол\Проекты\kryptos-k4\q4_lstm.py", line 49, in lm_logprob
+  File "q4_lstm.py", line 49, in lm_logprob
     logits, _ = LM(inp)
                 ^^^^^^^
-  File "C:\Users\semin\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+  File "Python311\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+  File "Python311\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
     return forward_call(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\OneDrive\Рабочий стол\Проекты\kryptos-k4\lstm_lm.py", line 27, in forward
+  File "lstm_lm.py", line 27, in forward
     h, state = self.rnn(self.emb(x), state)
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+  File "Python311\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+  File "Python311\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
     return forward_call(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\semin\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\rnn.py", line 1123, in forward
+  File "Python311\Lib\site-packages\torch\nn\modules\rnn.py", line 1123, in forward
     result = _VF.lstm(
              ^^^^^^^^^
 torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 12.04 GiB. GPU 0 has a total capacity of 8.00 GiB of which 3.35 GiB is free. Of the allocated memory 3.55 GiB is allocated by PyTorch, and 21.65 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
