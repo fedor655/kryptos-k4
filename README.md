@@ -1,5 +1,7 @@
 # Kryptos K4: журнал исследования
 
+> Unfortunately, this page is not available in English yet. You can translate it yourself, for example with your browser's built-in translator.
+
 **Статус на 26.12.2026: K4 не решён** (Paradigm: «Unsolved»; K5 не опубликован; метод нигде не раскрыт). Здесь собрано, что известно, что проверено и исключено, а также как всё воспроизвести.
 Все переборы, где это применимо, прошли положительный контроль: на тестовом тексте с заранее заложенным ключом поиск этот ключ находил.
 
